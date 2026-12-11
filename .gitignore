@@ -1,0 +1,50 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.vs/
+.idea/
+
+# Local environment variables
+.env
+.env.*
+
+# SQLite databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Private Telegram archive data
+data/
+exports/
+media/
+backups/
+result.json
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
