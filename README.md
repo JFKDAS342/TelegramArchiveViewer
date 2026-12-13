@@ -46,7 +46,7 @@ to external servers.
 
 ## Development Status
 
-Early development — planning and analysis.
+Early development - planning and analysis.
 
 The project is currently under active development.
 The listed features are planned and have not yet been implemented.
